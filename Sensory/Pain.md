@@ -62,7 +62,6 @@ In **General Comment No. 3 (CAT/C/GC/3, 2012)**, the UN Committee Against Tortur
 | :--- | :--- | :--- |
 | **Holistic Medical Rehabilitation (§§ 11–15)** | Rehabilitation must encompass specialized medical and psychological care tailored to restore function and dignity. | Post-withdrawal central sensitization, chronic migraine, and severe PTSD require targeted interventions (such as SGB and ketamine therapy) rather than benign neglect. |
 | **Non-Discrimination & Legal Status (§§ 32, 39)** | Access to rehabilitation may never be conditioned on immigration, asylum, or nationality status. | Contested asylum refusals under Art. 28(6) of Ireland's International Protection Act 2015 or non-recognition of UK citizenship by descent cannot lawfully bar urgent pain care. |
-| **Neurodivergence & Sensory Accessibility (§ 32)** | States must adapt environments and care pathways to the needs of persons with disabilities so procedures do not inflict secondary trauma. | Placing a survivor of acoustic custodial trauma into noisy, bright, unaccommodated administrative queues compounds neurological injury. |
 | **Immediate Enforceability (§§ 5, 19)** | The duty to provide rehabilitation is independent of criminal prosecution or conviction of state officials. | Access to medical care cannot be deferred indefinitely while cross-border civil or human rights claims remain unresolved. |
 
 ---
