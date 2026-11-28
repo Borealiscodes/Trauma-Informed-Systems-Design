@@ -100,7 +100,7 @@ Across the `Borealiscodes` software architecture (`CHARTER_v1_0.md`, `NonDual-Au
 
 ## 6. Conclusion
 
-Across the distance separating a buzzing concrete cell in Connecticut from a clinic waiting room in Dublin, witness literature records a single unbroken truth: **the denial of timely medical rehabilitation to a survivor of custodial trauma is itself a continuing violation of human dignity and bodily integrity.** Under UNCAT Article 14 and General Comment No. 3, states owe survivors accessible, specialized care regardless of administrative or citizenship disputes. Until those legal duties are honored in practice, self-authored sensory sanctuaries stand both as daily instruments of neurological survival and as an enduring documentary witness to what the state refused to heal.
+Across the distance separating a buzzing concrete cell in Connecticut from a refusal to provide Safeguarding by HSE in Dublin, witness literature records a single unbroken truth: **the denial of timely medical rehabilitation to a survivor of custodial trauma is itself a continuing violation of human dignity and bodily integrity.** Under UNCAT Article 14 and General Comment No. 3, states owe survivors accessible, specialized care regardless of administrative or citizenship disputes. Until those legal duties are honored in practice, self-authored sensory sanctuaries stand both as daily instruments of neurological survival and as an enduring documentary witness to what the state refused to heal.
 
 ---
 
