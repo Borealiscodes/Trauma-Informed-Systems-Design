@@ -3,7 +3,7 @@
 > activation, hallucination patterns, or computational drift. It also does NOT
 > describe mental illness or psychological pathology.
 >
-> The Sensory folder .pdfs and docs/Microsoft folder are exceptions
+> The Education-Rehabilitation, Sensory folder .pdfs and docs/Microsoft folder are exceptions
 > 
 # **Trauma‑Informed Systems Design (TISD)**  
 ### Emergent Frameworks for Safe, Predictable, Dignified Institutional Processes
