@@ -29,7 +29,7 @@ In preceding sections of this working preprint series, an LLM generated prose de
 
 * **Graduate-level training in criminology, law, and empirical research:** A Master of Science in Criminal Justice from the University of Cincinnati (awarded August 4, 2012; cumulative GPA 3.625), encompassing graduate coursework in criminal justice policy analysis, applied statistics, research methods, white-collar crime, and law and social control;
 * **Undergraduate honors training in justice systems and ethics:** A Bachelor of Arts in Criminology (minor in Sociology) from Central Connecticut State University (awarded May 21, 2011; Dean's List standing) and an Associate in Science in Criminal Justice with Institutional Honors from Tunxis Community College (awarded June 2, 2010); and
-* **State-regulated clinical emergency licensure:** Active State of Connecticut licenses as an Emergency Medical Technician (License No. 10289, granted January 2, 2009) and Advanced Emergency Medical Technician (License No. 1094, granted November 25, 2009), with zero licensure actions or pending charges.
+* **State-regulated clinical emergency licensure:** Former State of Connecticut licenses as an Emergency Medical Technician (License No. 10289, granted January 2, 2009) and Advanced Emergency Medical Technician (License No. 1094, granted November 25, 2009), with zero licensure actions or pending charges.
 
 ### 1.1 The Epistemic Scandal of the Shift
 
