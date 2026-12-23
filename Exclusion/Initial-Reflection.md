@@ -13,31 +13,33 @@ keywords:
   - neurodivergence
 ---
 
-# Canonized in Retrospect, Excluded in the Present: Academic Gatekeeping, Human Rights Rhetoric, and the Asymmetric Memory of the White Rose
+## Author's Methodological Note: Lexical Resistance, Institutional Bias, and Drafting Witness Literature with an LLM
 
-## Author's Methodological Note: Why Replacing "Alleged" with "Attested" Matters
+During the assembly of this preprint, two deliberate editorial interventions were required across the text: replacing the institutional hedge **"alleged"** with **"attested"** when referring to documented harms, and removing the qualifier **"perceived"** from descriptions of institutional failure (e.g., turning *"perceived failure"* into *"documented failure"*). Alongside these lexical corrections, compiling this manuscript surfaced a deeper methodological paradox: the risks and analytical utility of using a Large Language Model (LLM) to help structure witness literature (*testimonio*).
 
-During the assembly of this preprint, a deliberate editorial revision was required across the text: replacing the institutional hedge **"alleged"** with **"attested"** when referring to documented harms, administrative exclusions, and primary filings. This is not a minor stylistic preference; it addresses a core mechanism of epistemic erasure.
+### 1. Why Removing "Perceived" and Replacing "Alleged" with "Attested" Matters
 
-### 1. How Institutional Language Pre-Discredits Witness Testimony
-
-In legal, journalistic, and academic conventions, the word *"alleged"* is routinely treated as a neutral marker of objectivity. In practice, however, its application is deeply asymmetric:
+In legal, journalistic, and academic conventions, qualifiers like *"alleged"* and *"perceived"* are routinely defended as markers of scholarly neutrality. In practice, however, their application is structurally asymmetric:
 
 * **Deference to Institutional Records:** Statements issued by universities, courts, ministries, or United Nations offices are routinely treated as self-authenticating facts ("the University confirmed," "the Court ruled"), even when they consist of unverified assertions or procedural deflections.
-* **Default Skepticism Toward Uncredentialed Witnesses:** By contrast, primary records produced by an uncredentialed, neurodivergent, or displaced human rights defender—even when backed by signed governance letters, timestamped emails, video archives, and official UN Special Procedures receipt numbers (`z6w8galn`, `7h8j4uxj`)—are reflexively downgraded to *"alleged."*
+* **Psychologizing Structural Harm with "Perceived":** Labeling a documented refusal of protection, a jurisdictional catch-22, or a signed campus exclusion notice as a *"perceived failure"* shifts the locus of the problem from the institution's actions to the survivor's psychology. For neurodivergent human rights defenders—whose credibility is already routinely undermined through pathologizing tropes—*"perceived"* functions as subtle gaslighting, converting concrete documentary records into subjective impressions.
+* **Epistemic Demotion with "Alleged":** Similarly, applying *"alleged"* to primary records backed by signed governance letters, timestamped emails, video archives, and official UN Special Procedures receipt numbers (`z6w8galn`, `7h8j4uxj`) signals to readers that the witness's firsthand record is inherently suspect until validated by the very institutions implicated in the harm.
 
-When applied indiscriminately to documented events, *"alleged"* ceases to function as legal caution and instead operates as an **epistemic demotion**—signaling to readers that the witness's firsthand record is inherently suspect until validated by the very institutions implicated in the harm.
+Replacing *"alleged"* with **"attested"** and deleting **"perceived"** restores evidentiary precision without overclaiming judicial adjudication. To *attest* means to bear witness to and provide primary documentary evidence of an occurrence—reclaiming epistemic agency so that primary witness artifacts are not pre-emptively neutralized by bureaucratic vocabulary.
 
-### 2. What "Attested" Establishes
+### 2. The Paradox of Drafting Witness Literature with an LLM
 
-Replacing *"alleged"* with **"attested"** restores precision without overclaiming judicial adjudication:
+Using an LLM to organize, outline, and draft witness literature carries acute epistemic risks that must be named transparently rather than concealed:
 
-* **Evidentiary Grounding:** To *attest* means to bear witness to, certify, or provide primary documentary evidence of an occurrence. Describing a campus exclusion order, a complaint closure, or a pattern of transnational targeting as *attested* accurately reflects that the claim rests on preserved primary artifacts rather than rumor or speculation.
-* **Reclaiming Epistemic Agency:** In the tradition of witness literature (*testimonio*), the person who endured and documented an event is a primary epistemic authority, not a mere petitioner awaiting institutional permission to name their own reality.
-* **Exposing the Double Standard:** Just as the White Rose's 1943 leaflets were dismissed by state authorities as baseless treason before being recognized as verified historical testimony, contemporary witness documentation must not be pre-emptively neutralized by bureaucratic vocabulary.
+* **Embedded Institutional and Authority Bias:** LLMs are trained overwhelmingly on institutional, legal, and academic corpora that treat state agencies, courts, universities, and international organizations as default arbiters of legitimacy. Left unchecked, an LLM instinctively reproduces these norms—inserting defensive hedges (*"alleged,"* *"perceived,"* *"claimed"*) that soften institutional accountability and replicate the very credibility deficits survivors encounter in human rights bureaucracies.
+* **Risk of Smoothing or Sanitizing Testimony:** Generative models optimize for fluent, conventional academic prose. Without strict authorial oversight, an LLM can inadvertently flatten the urgency, moral clarity, or non-linear texture of neurodivergent witness testimony into sanitized institutional language.
+* **Security and Privacy Hazards:** Submitting sensitive primary records to commercial AI systems entails inherent data-exposure risks for defenders operating under active surveillance or transnational repression.
 
-By choosing **attested**, this preprint refuses to adopt linguistic conventions that privilege institutional self-exoneration over primary witness evidence.
+### 3. Algorithmic Bias as a Diagnostic Mirror for Pattern Recognition
 
+Despite these dangers, critically co-drafting with an LLM offers survivors and independent researchers a unique analytical advantage: **exposing institutional bias in real time**.
+
+Because an LLM encodes the dominant interpretive reflexes of legal, academic, and bureaucratic institutions, its default hedging acts as a controlled mirror of how power speaks. When a survivor observes the model reflexively inserting *"perceived"* or *"alleged"* around documented exclusions—and actively intervenes to strip those hedges out—the drafting process itself becomes an exercise in **structural pattern recognition**. Rather than surrendering narrative control to the machine, the witness uses the model's institutional reflexes to identify, dissect, and dismantle the exact linguistic mechanisms used to silence non-institutional voices.
 
 ## Abstract
 
